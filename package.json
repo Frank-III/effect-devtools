@@ -1,0 +1,20 @@
+{
+  "name": "effect-devtools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm --filter=\"./packages/**\" build",
+    "dev": "pnpm --filter=\"./packages/**\" dev",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "clean": "pnpm --filter=\"./packages/**\" clean"
+  },
+  "devDependencies": {
+    "@effect/vitest": "^0.25.1",
+    "@types/node": "^24.2.1",
+    "typescript": "^5.7.2",
+    "vitest": "^3.2.4"
+  },
+  "packageManager": "pnpm@8.15.0+sha512.ea45517d5285d123eac02c3793505fa1fd6da90a2fc60d1e8d9e0c1e9292886ecfaff513f062b9d1cc8021bb8615033b1ac5bea3b2ee3fc165a6d7034bbe6b03"
+}

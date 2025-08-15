@@ -1,0 +1,29 @@
+{
+  "name": "@effect-devtools/client",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@effect-devtools/core": "workspace:*",
+    "@effect/experimental": "^0.54.6",
+    "@effect/platform": "^0.90.3",
+    "@effect/platform-browser": "^0.70.0",
+    "@effect/rpc": "^0.69.0",
+    "effect": "^3.12.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.14.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.0"
+  }
+}

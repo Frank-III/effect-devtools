@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebSocket Test</title>
+</head>
+<body>
+    <h1>WebSocket Connection Test</h1>
+    <div id="status">Connecting...</div>
+    <div id="messages"></div>
+    
+    <script>
+        const ws = new WebSocket('ws://localhost:42069/rpc/ws');
+        const status = document.getElementById('status');
+        const messages = document.getElementById('messages');
+        
+        ws.onopen = () => {
+            console.log('WebSocket connected');
+            status.textContent = 'Connected!';
+            messages.innerHTML += '<p>WebSocket connected successfully</p>';
+        };
+        
+        ws.onerror = (error) => {
+            console.error('WebSocket error:', error);
+            status.textContent = 'Connection error!';
+            messages.innerHTML += '<p>Error: ' + error + '</p>';
+        };
+        
+        ws.onclose = (event) => {
+            console.log('WebSocket closed:', event.code, event.reason);
+            status.textContent = 'Connection closed!';
+            messages.innerHTML += '<p>Closed: ' + event.code + ' ' + event.reason + '</p>';
+        };
+        
+        ws.onmessage = (event) => {
+            console.log('Message received:', event.data);
+            messages.innerHTML += '<p>Message: ' + event.data + '</p>';
+        };
+    </script>
+</body>
+</html>
