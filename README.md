@@ -1,6 +1,6 @@
 # Effect DevTools
 
-Developer tools for Effect applications with real-time WebSocket communication, built using Effect's native Socket API and Solid.js for the UI.
+Developer tools for Effect applications with real-time WebSocket communication, built using Effect's native Socket API and Solid.js for the UI. Inspired by [TanStack DevTools](https://github.com/TanStack/devtools) architecture and UI design.
 
 ## Architecture
 
@@ -24,7 +24,7 @@ WebSocket server implementation using Effect's platform HTTP server with upgrade
 Browser client with WebSocket connection and reactive queries using Effect's Reactivity.
 
 ### @effect-devtools/ui
-Solid.js UI components for the DevTools panel, adapted from TanStack DevTools design.
+Solid.js UI components for the DevTools panel, with UI patterns and design inspired by [TanStack DevTools](https://github.com/TanStack/devtools).
 
 ## Getting Started
 
